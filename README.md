@@ -16,7 +16,7 @@ I study finance at ESSEC Business School in Singapore, and I design, build and r
 - **[Compass](https://software.bebinc.com/work/compass)**: equity research and valuation, with prices, SEC filings, a DCF and notes. [Open it](https://compass.bebinc.com)
 - **[Keel](https://software.bebinc.com/work/keel)**: budgets and spending in 12 currencies, made for the phone, works offline. [Open it](https://keel.bebinc.com)
 - **[C&P Conciergerie](https://software.bebinc.com/work/cp-conciergerie)**: four connected apps that run a property management business, from the first request to direct booking. [Visit the site](https://cp-conciergerie.com)
-- **[gitignore-audit](https://github.com/chrlesbe/gitignore-audit)**: a command-line check that warns you when a secret file is staged in git. Contributions welcome.
+- **[gitignore-audit](https://github.com/chrlesbe/gitignore-audit)**: a command-line check that warns you when a secret file is staged in git. Contributions welcome.<br>
   [![npm version](https://img.shields.io/npm/v/gitignore-audit)](https://www.npmjs.com/package/gitignore-audit) [![Test status](https://github.com/chrlesbe/gitignore-audit/actions/workflows/test.yml/badge.svg)](https://github.com/chrlesbe/gitignore-audit/actions/workflows/test.yml)
 
 ## Tools
